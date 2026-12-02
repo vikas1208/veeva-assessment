@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Veeva Assessment Suites" parallel="tests" thread-count="3">
+    <test name="Core Product">
+        <classes><class name="com.veeva.cp.runners.CoreProductRunner"/></classes>
+    </test>
+    <test name="Sixers">
+        <classes><class name="com.veeva.dp1.runners.Dp1Runner"/></classes>
+    </test>
+    <test name="Bulls">
+        <classes><class name="com.veeva.dp2.runners.Dp2Runner"/></classes>
+    </test>
+</suite>

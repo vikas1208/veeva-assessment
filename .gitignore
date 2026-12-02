@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.log
+*.class
+.metadata/
+**/target/
+build-output/
+**/build-output/
+test-output/
+**/test-output/

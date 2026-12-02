@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Core Product Suite" parallel="methods" thread-count="2">
+    <test name="Core Product Cucumber Tests">
+        <classes>
+            <class name="com.veeva.cp.runners.CoreProductRunner"/>
+        </classes>
+    </test>
+</suite>
